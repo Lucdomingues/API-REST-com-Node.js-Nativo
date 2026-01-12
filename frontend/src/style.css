@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body, html{
+    font-family: "Inter", sans-serif;
+}
+.popup{
+    position: absolute;
+    right: 30px;
+padding: 20px 40px;
+border-radius: 30px;
+width: 200px;
+opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.7s ease;
+}
+.popup-alert{
+    position: relative;
+}
+.popup-green{
+    border: 2px solid green;
+    background-color: greenyellow;
+}
+.popup-green span {
+    color: rgb(1, 15, 1);
+}
+.popup-red{
+    border: 2px solid red;
+    background-color: rgb(219, 119, 119);
+}
+.popup-red span {
+    color: rgb(66, 6, 6);
+}
+.show{
+    opacity: 1;
+  transform: translateY(0);
+}
+input{
+        padding: 10px 20px 10px 10px;
+        border-radius: 30px;
+        border: 1px solid #979797;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 20px 0px;
+    max-width: 600px;
+}
+button{
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    color: #FFF;
+    cursor: pointer;
+    background-color: rgb(9, 9, 134);
+}
+.close{
+    display: none;
+}
+.open{
+    display: block;
+}.container-forms{
+    display: flex;
+        gap: 102px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 36px;
+}
+.users{
+        list-style-type: none;
+    padding: 20px;
+    width: 249px;
+    border: 1px solid #6b6b6b;
+    border-radius: 30px;
+}
+.users div{
+    display: flex;
+    justify-content: center;
+}
+.users div span{
+    cursor: pointer;
+}
+.container-main-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 1024px) {
+  #list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .container-forms {
+    gap: 40px;
+  }
+}
+@media (max-width: 768px) {
+    h1{
+        text-align: center;
+        font-size: 30px;
+    }
+  #list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .container-forms {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  input,
+  button {
+    width: 100%;
+  }
+
+  .popup {
+    right: 50%;
+    transform: translate(50%, 10px);
+    width: calc(100% - 40px);
+    max-width: 320px;
+  }
+
+  .show {
+    transform: translate(50%, 0);
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .users {
+    padding: 16px;
+  }
+
+  .popup {
+    padding: 16px 20px;
+    border-radius: 20px;
+  }
+}

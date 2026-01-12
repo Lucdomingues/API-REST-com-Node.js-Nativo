@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Api Rest Nativa</title>
+</head>
+<body>
+    <main>
+        <section>
+            <div class="popup-alert">
+                <div class="popup">
+                    <span></span>
+                </div>
+            </div>
+            <div class="container-main-form">
+                <h1>Api Rest Nativa - Node.js</h1>
+            <div class="container-forms">
+                <div id="container-get">
+                    <button id="get" type="button">Buscar todos Usuários</button>
+                </div>
+                <div id="container-id">
+                    <h2>Busque um usuário <br> específico</h2>
+                    <form id="form-get-id">
+                        <input type="text" name="identificador" placeholder="Identificador do usuário">
+                        <button type="submit">Buscar usuário</button>
+                    </form>
+                </div>
+                <div id="container-create">
+                    <h2>Crie um usuário</h2>
+                    <form id="form-create">
+                        <input type="text" name="nome" placeholder="Nome" required>
+                        <input type="text" name="email"  placeholder="Email" required>
+                        <button type="submit">Adicionar Usuário</button>
+                    </form>
+                </div>
+                <div id="container-update">
+                    <h2>Atualize um usuário</h2>
+                    <form id="form-update">
+                        <input type="text" name="identificador" placeholder="Identificador do usuário" required>
+                        <input type="text" name="nome" placeholder="Nome">
+                        <input type="text" name="email" placeholder="Email">
+                        <button type="submit">Atualizar Usuário</button>
+                    </form>
+                </div>
+                
+            </div>
+            <button id="close" class="close" type="button">X</button>
+            </div>
+        </section>
+        <section>
+            <ul id="list"></ul>
+        </section>
+    </main>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
